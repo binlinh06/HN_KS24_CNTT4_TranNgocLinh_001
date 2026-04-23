@@ -62,7 +62,7 @@ public class BookController {
                 dir.mkdirs();
             }
 
-            String fileName = System.currentTimeMillis() + "_" + file.getOriginalFilename();
+            String fileName = file.getOriginalFilename();
             file.transferTo(new File(uploadDir + fileName));
 
             book.setCoverImage(fileName);

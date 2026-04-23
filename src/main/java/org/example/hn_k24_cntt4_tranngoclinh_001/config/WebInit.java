@@ -1,4 +1,4 @@
-package org.example.demo_2.config;
+package org.example.hn_k24_cntt4_tranngoclinh_001.config;
 
 import jakarta.servlet.MultipartConfigElement;
 import jakarta.servlet.ServletRegistration;
